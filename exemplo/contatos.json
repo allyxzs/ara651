@@ -1,0 +1,10 @@
+[
+  {"nome": "Ana Ribeiro", "email": "ana@exemplo.com", "cidade": "Curitiba",
+   "tags": ["familia", "aniversario"]},
+  {"nome": "Bruno Sales", "email": "bruno@exemplo.com", "cidade": "Recife",
+   "tags": ["trabalho"]},
+  {"nome": "Clara Nunes", "email": "clara@exemplo.com", "cidade": "Belém",
+   "tags": ["familia"]},
+  {"nome": "Diego Prado", "email": "diego@exemplo.com", "cidade": "Goiânia",
+   "tags": []}
+]
