@@ -1,0 +1,18 @@
+[package]
+name = "ara651"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 651 Exportador Universal — seus dados saindo de qualquer serviço em formato aberto, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara651"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara651"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
